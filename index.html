@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SURVEY LAYANAN MUHADESTA</title>
+    <!-- Memuat Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Kustomisasi tambahan jika diperlukan */
+        .bg-nature-pattern {
+            /* Anda bisa mengganti URL ini dengan gambar alam hijau resolusi tinggi lainnya jika diinginkan */
+            background-image: linear-gradient(rgba(4, 120, 87, 0.85), rgba(6, 78, 59, 0.9)), url('https://images.unsplash.com/photo-1508349937151-22b68b72d5b1?q=80&w=2070&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-nature-pattern min-h-screen font-sans text-slate-800 flex flex-col">
+
+    <!-- Bagian Navigasi (Header) -->
+    <header class="bg-white/10 backdrop-blur-md border-b border-white/20 shadow-sm sticky top-0 z-50">
+        <div class="max-w-5xl mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <!-- Logo Menggunakan Gambar yang Disediakan -->
+                <div class="w-12 h-12 rounded-full overflow-hidden bg-white shadow-md flex-shrink-0 border-2 border-green-200">
+                    <img src="LOGO MUHADESTA_2.jpg" alt="Logo Muhadesta" class="w-full h-full object-cover">
+                </div>
+                <div>
+                    <h1 class="text-xl md:text-2xl font-bold tracking-wide leading-tight text-white drop-shadow-md">MUHADESTA</h1>
+                    <span class="text-xs text-green-100 block font-medium tracking-wider drop-shadow-sm">SMP MUHAMMADIYAH 2 DEPOK</span>
+                </div>
+            </div>
+            <nav class="hidden md:block">
+                <ul class="flex space-x-6 text-sm font-medium text-white">
+                    <li><a href="#" class="hover:text-green-200 transition-colors drop-shadow-sm">Beranda</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Konten Utama -->
+    <main class="max-w-5xl mx-auto mt-12 md:mt-20 px-4 pb-12 flex-grow w-full flex flex-col items-center justify-center">
+        
+        <!-- Judul Halaman -->
+        <div class="text-center mb-12 glass-card p-8 rounded-3xl shadow-xl max-w-3xl w-full">
+            <h2 class="text-3xl md:text-4xl lg:text-5xl font-extrabold text-green-900 mb-4 drop-shadow-sm">SURVEY LAYANAN</h2>
+            <div class="w-24 h-1.5 bg-green-500 mx-auto rounded-full mb-4"></div>
+            <p class="text-lg text-slate-700 max-w-xl mx-auto font-medium">
+                Partisipasi Anda sangat berarti bagi peningkatan kualitas layanan SMP Muhammadiyah 2 Depok. Silakan pilih kategori survey di bawah ini.
+            </p>
+        </div>
+
+        <!-- Dua Kotak Tombol (Grid Bersebelahan) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 w-full max-w-4xl">
+            
+            <!-- Kotak Link Pertama: Wali Murid -->
+            <a href="https://forms.gle/n4VNMTj5Wo9g7QQ97" target="_blank" rel="noopener noreferrer" class="group glass-card rounded-3xl shadow-lg hover:shadow-2xl transition-all duration-300 overflow-hidden transform hover:-translate-y-2 flex flex-col h-full border-t-4 border-t-green-600">
+                <div class="p-8 text-center flex flex-col h-full justify-between items-center">
+                    
+                    <div class="w-24 h-24 bg-green-50 text-green-700 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300 shadow-inner border border-green-100">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+                        </svg>
+                    </div>
+                    
+                    <div class="flex-grow flex flex-col justify-center">
+                        <h3 class="text-2xl font-bold text-slate-800 mb-3 group-hover:text-green-700 transition-colors">Wali Muhadesta</h3>
+                        <p class="text-sm text-slate-500 mb-6">Survey khusus untuk Bapak/Ibu Wali Murid aktif.</p>
+                    </div>
+
+                    <span class="inline-flex items-center justify-center gap-2 bg-green-600 text-white font-semibold py-3.5 px-8 rounded-full group-hover:bg-green-700 transition-colors w-full shadow-md text-lg">
+                        Mulai Survey
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                        </svg>
+                    </span>
+                </div>
+            </a>
+
+            <!-- Kotak Link Kedua: Calon Wali Murid -->
+            <a href="https://forms.gle/waoH5v4LLQk4AXLP8" target="_blank" rel="noopener noreferrer" class="group glass-card rounded-3xl shadow-lg hover:shadow-2xl transition-all duration-300 overflow-hidden transform hover:-translate-y-2 flex flex-col h-full border-t-4 border-t-emerald-500">
+                <div class="p-8 text-center flex flex-col h-full justify-between items-center">
+                    
+                    <div class="w-24 h-24 bg-emerald-50 text-emerald-600 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300 shadow-inner border border-emerald-100">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 9v3m0 0v3m0-3h3m-3 0h-3m-2-5a4 4 0 11-8 0 4 4 0 018 0zM3 20a6 6 0 0112 0v1H3v-1z" />
+                        </svg>
+                    </div>
+
+                    <div class="flex-grow flex flex-col justify-center">
+                        <h3 class="text-2xl font-bold text-slate-800 mb-3 group-hover:text-emerald-600 transition-colors">Calon Wali Muhadesta</h3>
+                        <p class="text-sm text-slate-500 mb-6">Survey untuk calon Wali Murid yang akan mendaftar.</p>
+                    </div>
+                    
+                    <span class="inline-flex items-center justify-center gap-2 bg-emerald-500 text-white font-semibold py-3.5 px-8 rounded-full group-hover:bg-emerald-600 transition-colors w-full shadow-md text-lg">
+                        Mulai Survey
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                        </svg>
+                    </span>
+                </div>
+            </a>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-black/40 backdrop-blur-md text-green-50 py-6 text-center mt-auto border-t border-white/10">
+        <p class="text-sm">&copy; 2026 MUHADESTA - SMP Muhammadiyah 2 Depok.</p>
+    </footer>
+
+</body>
+</html>
